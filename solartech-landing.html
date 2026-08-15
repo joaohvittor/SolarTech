@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+    
+    <!-- SEO PRINCIPAL -->
+    <title>SolarTech | Energia Solar em São Paulo</title>
+    <meta name="description" content="Reduza sua conta de luz em até 95% com energia solar. Economize todos os meses e valorize o seu imóvel. Faça sua simulação gratuita!">
+    <meta name="keywords" content="energia solar, painel solar, fotovoltaica, economia conta de luz, SolarTech">
+    
+    <!-- COR DA BARRA NO CELULAR -->
+    <meta name="theme-color" content="#FFC107">
+
+    <!-- BOOTSTRAP 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- META PIXEL CODE -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'SEU_PIXEL_ID_AQUI'); // <-- substitua pelo ID real do Pixel
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=SEU_PIXEL_ID_AQUI&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- END META PIXEL CODE -->
+
+    <style>
+        :root {
+            --solar-yellow: #FFC107;
+            --solar-yellow-hover: #e0a800;
+            --solar-blue: #0A192F;
+            --solar-blue-light: #0d2344;
+            --text-dark: #212529;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-dark);
+            background-color: #f8f9fa;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+        }
+
+        /* HEADER / NAVBAR */
+        .navbar-custom {
+            background-color: #ffffff;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .navbar-custom img {
+            max-height: 45px;
+        }
+
+        .btn-whatsapp-header {
+            background-color: var(--solar-blue);
+            color: #fff;
+            border-radius: 50px;
+            padding: 8px 20px;
+            font-weight: 700;
+            font-size: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-whatsapp-header:hover {
+            background-color: var(--solar-blue-light);
+            color: #fff;
+        }
+
+        /* HERO SECTION */
+        .hero-section {
+            position: relative;
+            background: linear-gradient(rgba(10, 25, 47, 0.6), rgba(10, 25, 47, 0.7)), url('https://images.unsplash.com/photo-1509391365370-d85334c44fad?auto=format&fit=crop&w=1200&q=80') no-repeat center center;
+            background-size: cover;
+            color: #ffffff;
+            padding: 60px 20px 80px 20px;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+        }
+
+        .hero-section h1 {
+            font-size: clamp(2rem, 7vw, 3.2rem);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero-section h1 span {
+            color: var(--solar-yellow);
+        }
+
+        .hero-section p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .btn-simulate {
+            background-color: var(--solar-yellow);
+            color: var(--text-dark);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 1rem;
+            padding: 16px 30px;
+            border-radius: 50px;
+            border: none;
+            text-transform: uppercase;
+            box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            max-width: 450px;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        .btn-simulate:hover {
+            background-color: var(--solar-yellow-hover);
+            transform: translateY(-2px);
+        }
+
+        /* VANTAGENS */
+        .advantages-section {
+            padding: 50px 0;
+            background-color: #ffffff;
+        }
+
+        .section-subtitle {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+            color: #d4a017;
+            display: block;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.8rem;
+            color: var(--solar-blue);
+            margin-bottom: 40px;
+        }
+
+        .advantage-card {
+            text-align: center;
+            padding: 10px 6px;
+            position: relative;
+        }
+
+        /* Linha divisória entre os cards (exceto o último) */
+        .col-4:not(:last-child) .advantage-card::after {
+            content: '';
+            position: absolute;
+            right: -12px;
+            top: 8px;
+            bottom: 8px;
+            width: 1px;
+            background-color: #e0e0e0;
+        }
+
+        .advantage-icon-wrapper {
+            width: 72px;
+            height: 72px;
+            background-color: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 14px auto;
+            color: var(--solar-blue);
+        }
+
+        .advantage-icon-wrapper svg {
+            width: 32px;
+            height: 32px;
+            display: block;
+        }
+
+        .advantage-card h3 {
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: var(--solar-blue);
+            line-height: 1.2;
+        }
+
+        .advantage-card p {
+            font-size: 0.72rem;
+            color: #6c757d;
+            margin-bottom: 0;
+            line-height: 1.35;
+        }
+
+        @media (min-width: 768px) {
+            .advantage-card {
+                padding: 20px 15px;
+            }
+            .advantage-icon-wrapper {
+                width: 90px;
+                height: 90px;
+                margin-bottom: 20px;
+            }
+            .advantage-icon-wrapper svg {
+                width: 38px;
+                height: 38px;
+            }
+            .advantage-card h3 {
+                font-size: 1.1rem;
+                margin-bottom: 10px;
+            }
+            .advantage-card p {
+                font-size: 0.9rem;
+            }
+        }
+
+        /* DEPOIMENTOS / PROVA SOCIAL */
+        .testimonial-section {
+            padding: 50px 0;
+            background-color: #f1f3f5;
+        }
+
+        .testimonial-box {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            position: relative;
+            max-width: 550px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .testimonial-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid var(--solar-yellow);
+        }
+
+        .stars {
+            color: #ffc107;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            font-size: 0.95rem;
+            color: #495057;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--solar-blue);
+            margin-bottom: 2px;
+        }
+
+        .testimonial-role {
+            font-size: 0.8rem;
+            color: #6c757d;
+        }
+
+        .carousel-arrow {
+            background: #ffffff;
+            border: 1px solid #dee2e6;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            color: var(--solar-blue);
+        }
+
+        .carousel-arrow-left { left: -20px; }
+        .carousel-arrow-right { right: -20px; }
+
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 25px;
+            position: static;
+            padding: 0;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #ced4da;
+            display: inline-block;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .dot.active {
+            background-color: var(--solar-blue);
+            width: 25px;
+            border-radius: 5px;
+        }
+
+        /* BOTTOM CTA BANNER */
+        .bottom-cta {
+            background-color: var(--solar-blue);
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .bottom-cta i {
+            font-size: 40px;
+            color: var(--solar-yellow);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .bottom-cta h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .bottom-cta span {
+            color: var(--solar-yellow);
+        }
+
+        .bottom-cta-link {
+            color: inherit;
+            text-decoration: none;
+            display: block;
+            cursor: pointer;
+        }
+
+        .bottom-cta-link:hover h3 {
+            text-decoration: underline;
+        }
+
+        /* WHATSAPP FLUTUANTE */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 32px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 1050;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1ebe5d;
+            transform: scale(1.08);
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="navbar-custom sticky-top">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <svg width="35" height="35" viewBox="0 0 24 24" fill="#FFC107" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="5" />
+                    <path d="M12 2V4M12 20V22M4 12H2M22 12H20M5.314 5.314L6.728 6.728M17.272 17.272L18.686 18.686M5.314 18.686L6.728 17.272M17.272 6.728L18.686 5.314" stroke="#FFC107" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <div style="line-height: 1.1;">
+                    <span style="font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 1.1rem; color: var(--solar-blue);">SolarTech</span><br>
+                    <span style="font-size: 8px; font-weight: 700; letter-spacing: 1px; color: #6c757d;">ENERGIA SOLAR</span>
+                </div>
+            </a>
+            <a href="https://wa.me/5511999999999" class="btn-whatsapp-header" target="_blank" rel="noopener" onclick="trackWhatsAppClick('header')">
+                <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1>Reduza sua conta de luz em até <span>95%</span> com <span>Energia Solar</span></h1>
+            <p>Economize todos os meses e ainda valorize o seu imóvel de forma rápida e garantida.</p>
+            <div class="d-flex justify-content-center">
+                <a href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20simular%20minha%20economia%20solar." class="btn-simulate" target="_blank" rel="noopener" onclick="trackWhatsAppClick('hero_cta')">
+                    SIMULAR ECONOMIA AGORA <i class="bi bi-chevron-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- VANTAGENS DA ENERGIA SOLAR -->
+    <section class="advantages-section">
+        <div class="container">
+            <span class="section-subtitle">Vantagens da</span>
+            <h2 class="section-title">Energia Solar</h2>
+            
+            <div class="row g-4">
+                <!-- Vantagem 1: Sustentabilidade -->
+                <div class="col-4">
+                    <div class="advantage-card">
+                        <div class="advantage-icon-wrapper">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 22L24 8L42 22" stroke="#0A192F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M10 19V40H38V19" stroke="#0A192F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <rect x="20" y="28" width="8" height="12" fill="#FFC107"/>
+                            </svg>
+                        </div>
+                        <h3>Sustentabilidade</h3>
+                        <p>Reduza impactos ambientais e contribua ativamente com o planeta.</p>
+                    </div>
+                </div>
+                <!-- Vantagem 2: Valorização do Imóvel -->
+                <div class="col-4">
+                    <div class="advantage-card">
+                        <div class="advantage-icon-wrapper">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="14" width="30" height="20" rx="3" stroke="#0A192F" stroke-width="2.5"/>
+                                <rect x="37" y="20" width="5" height="8" rx="1.5" fill="#0A192F"/>
+                                <path d="M24 18L16 26H22L20 30L28 22H22L24 18Z" fill="#FFC107"/>
+                            </svg>
+                        </div>
+                        <h3>Valorização do Imóvel</h3>
+                        <p>Imóveis com energia solar valem mais no mercado imobiliário.</p>
+                    </div>
+                </div>
+                <!-- Vantagem 3: Energia Limpa -->
+                <div class="col-4">
+                    <div class="advantage-card">
+                        <div class="advantage-icon-wrapper">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="26" width="6" height="14" stroke="#0A192F" stroke-width="2.5"/>
+                                <rect x="16" y="18" width="6" height="22" stroke="#0A192F" stroke-width="2.5"/>
+                                <rect x="26" y="10" width="6" height="30" stroke="#0A192F" stroke-width="2.5"/>
+                                <path d="M6 16L18 8L28 12L38 4" stroke="#0A192F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M32 4H39V11" stroke="#0A192F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="38" cy="34" r="8" fill="#FFC107"/>
+                                <path d="M38 30V38M34.5 34H41.5" stroke="#0A192F" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Energia Limpa</h3>
+                        <p>Gere sua própria energia de forma renovável e sem poluir.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUEM JÁ ECONOMIZA -->
+    <section class="testimonial-section">
+        <div class="container">
+            <span class="section-subtitle">Quem já economiza</span>
+            <h2 class="section-title">Aprova e Recomenda</h2>
+
+            <div style="position: relative; max-width: 600px; margin: 0 auto;">
+                <!-- Setas de navegação do carrossel -->
+                <div class="carousel-arrow carousel-arrow-left" data-bs-target="#testimonialCarousel" data-bs-slide="prev" role="button" tabindex="0" aria-label="Depoimento anterior">
+                    <i class="bi bi-chevron-left"></i>
+                </div>
+                <div class="carousel-arrow carousel-arrow-right" data-bs-target="#testimonialCarousel" data-bs-slide="next" role="button" tabindex="0" aria-label="Próximo depoimento">
+                    <i class="bi bi-chevron-right"></i>
+                </div>
+
+                <!-- Carrossel de Depoimentos (Bootstrap 5) -->
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="false">
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <div class="testimonial-box">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Carlos Mendes" class="testimonial-avatar">
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="testimonial-text">"A instalação foi rápida e o atendimento excelente. Hoje minha conta de luz é quase zero! Melhor investimento que fiz."</p>
+                                <div class="testimonial-author">Carlos Mendes</div>
+                                <div class="testimonial-role">Cliente SolarTech</div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="testimonial-box">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Fernanda Lima" class="testimonial-avatar">
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="testimonial-text">"Economizo todo mês e ainda ajudo o meio ambiente. A equipe da SolarTech foi super atenciosa em todo o processo."</p>
+                                <div class="testimonial-author">Fernanda Lima</div>
+                                <div class="testimonial-role">Cliente SolarTech</div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="testimonial-box">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Roberto Alves" class="testimonial-avatar">
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="testimonial-text">"Fiquei receoso no início, mas o retorno veio rápido. Em menos de um ano o sistema já estava se pagando."</p>
+                                <div class="testimonial-author">Roberto Alves</div>
+                                <div class="testimonial-role">Cliente SolarTech</div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="testimonial-box">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="Juliana Costa" class="testimonial-avatar">
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="testimonial-text">"Atendimento nota 10 e instalação sem dor de cabeça. Recomendo a SolarTech para todos os meus vizinhos!"</p>
+                                <div class="testimonial-author">Juliana Costa</div>
+                                <div class="testimonial-role">Cliente SolarTech</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Paginação / Dots -->
+                <div class="carousel-dots">
+                    <span class="dot active" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" role="button" tabindex="0" aria-label="Depoimento 1"></span>
+                    <span class="dot" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" role="button" tabindex="0" aria-label="Depoimento 2"></span>
+                    <span class="dot" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" role="button" tabindex="0" aria-label="Depoimento 3"></span>
+                    <span class="dot" data-bs-target="#testimonialCarousel" data-bs-slide-to="3" role="button" tabindex="0" aria-label="Depoimento 4"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTTOM CTA BANNER -->
+    <section class="bottom-cta">
+        <div class="container">
+            <a href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20fazer%20uma%20simulação%20de%20energia%20solar." class="bottom-cta-link" target="_blank" rel="noopener" onclick="trackWhatsAppClick('bottom_cta')">
+                <i class="bi bi-calculator"></i>
+                <h3>Quer saber quanto você pode economizar?</h3>
+                <p class="mb-0"><span>Faça sua simulação</span> agora mesmo pelo WhatsApp!</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- WHATSAPP FIXO -->
+    <a href="https://wa.me/5511999999999?text=Olá,%20gostaria%20de%20fazer%20uma%20simulação%20de%20energia%20solar." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp" onclick="trackWhatsAppClick('floating_button')">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- EVENTO DE CONTATO DO PIXEL (dispara em qualquer clique nos botões de WhatsApp) -->
+    <script>
+        function trackWhatsAppClick(source) {
+            if (typeof fbq === 'function') {
+                fbq('track', 'Contact', { content_name: source });
+            }
+        }
+    </script>
+
+    <!-- SINCRONIZA OS DOTS CUSTOMIZADOS COM O CARROSSEL -->
+    <script>
+        var testimonialCarousel = document.getElementById('testimonialCarousel');
+        var dots = document.querySelectorAll('.carousel-dots .dot');
+
+        testimonialCarousel.addEventListener('slide.bs.carousel', function (event) {
+            dots.forEach(function (dot, index) {
+                dot.classList.toggle('active', index === event.to);
+            });
+        });
+    </script>
+</body>
+</html>
